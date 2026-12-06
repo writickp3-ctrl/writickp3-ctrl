@@ -23,7 +23,7 @@
 ```python
 writick = {
     "role"        : "Backend & Data Pipeline Engineer",
-    "degree"      : "M.E. CSE @ TIET Patiala (CGPA: 9.72 / 10 — Top of Batch)",
+    "degree"      : "M.E. CSE @ TIET Patiala (CGPA: 8.82 / 10 (Top performer in 1st semester))",
     "gate"        : "GATE 2025 Qualified — CS & IT",
     "internship"  : "TCS iON Kolkata — Production NLP Backend (125hr delivery)",
     "core"        : ["System Design", "REST APIs", "Data Pipelines", "ML Backends"],
